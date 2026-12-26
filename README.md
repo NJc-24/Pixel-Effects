@@ -1,1 +1,1 @@
-# img2ascii
+# Pixel effects using Javascript & HTML Canvas
